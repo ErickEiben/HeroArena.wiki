@@ -10,8 +10,8 @@ Fast Paced and competitive, at the edge of your seat. Always engaged and ready t
 	These feelings will be provoked by the players being in an enclosed arena with each other, a timer ticking down showing when the match ends, and skillshot projectiles shooting off from characters that can do damage to you if you don’t move out of the way in time.
 
 ## Characters
-[Xander the Civet](https://github.com/ErickEiben/HeroArenaProject/wiki/Xander-the-Civet)
+[Xander the Civet](https://github.com/ErickEiben/HeroArena/wiki/Xander-the-Civet)
 
-[Shera the Dancer] (https://github.com/ErickEiben/HeroArenaProject/wiki/Shera-the-Dancer)
+[Shera the Dancer] (https://github.com/ErickEiben/HeroArena/wiki/Shera-the-Dancer)
 
-[Viscard the Sanguine] (https://github.com/ErickEiben/HeroArenaProject/wiki/Viscard-the-Sanguine)
+[Viscard the Sanguine] (https://github.com/ErickEiben/HeroArena/wiki/Viscard-the-Sanguine)
