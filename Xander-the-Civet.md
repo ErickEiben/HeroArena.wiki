@@ -10,7 +10,7 @@ Xander the Civet is a fast moving, low health Damage Dealer.
 ## Basic Attack
 His basic attacks consist of throwing grenades that produce a small amount of Area of Effect damage.
 
-**Damage:** 15 per grenade
+**Damage:** 5 per grenade
 
 **Attack Speed:** .75s
 
