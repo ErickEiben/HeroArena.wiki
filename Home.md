@@ -12,6 +12,6 @@ Fast Paced and competitive, at the edge of your seat. Always engaged and ready t
 ## Characters
 [Xander the Civet](https://github.com/ErickEiben/HeroArena/wiki/Xander-the-Civet)
 
-[Shera the Dancer] (https://github.com/ErickEiben/HeroArena/wiki/Shera-the-Dancer)
+[Shera the Dancer](https://github.com/ErickEiben/HeroArena/wiki/Shera-the-Dancer)
 
-[Viscard the Sanguine] (https://github.com/ErickEiben/HeroArena/wiki/Viscard-the-Sanguine)
+[Viscard the Sanguine](https://github.com/ErickEiben/HeroArena/wiki/Viscard-the-Sanguine)
