@@ -14,4 +14,4 @@ Fast Paced and competitive, at the edge of your seat. Always engaged and ready t
 
 [Shera the Dancer](https://github.com/ErickEiben/HeroArena/wiki/Shera-the-Dancer)
 
-[Viscard the Sanguine](https://github.com/ErickEiben/HeroArena/wiki/Viscard-the-Sanguine)
+[Jeremiah the Sanguine](https://github.com/ErickEiben/HeroArena/wiki/Viscard-the-Sanguine)
