@@ -8,15 +8,22 @@ Xander the Civet is a fast moving, low health Damage Dealer.
 **Stamina:** 75
 
 ## Basic Attack
-His basic attacks consist of throwing grenades that produce a small amount of Area of Effect damage.
+Grenade Toss- throws 3 grenades in front of him at a medium range. Deals small AoE damage.
 
-**Damage:** 5 per grenade
+**Damage:** 15 damage (5 per grenade)
 
-**Attack Speed:** .75s
+**Attack Speed:** .5s (2 attacks/second)
 
 **Global Cooldown:** .25s
 
 ## Ability 1
+Set Mine- Sets a mine down in the ground that detonates when another player walks over it.
+
+**Damage:**
+
+**Attack Speed:**
+
+**Global Cooldown**
 
 ## Ability 2
 
